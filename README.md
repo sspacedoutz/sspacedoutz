@@ -5,7 +5,7 @@
 
 [♡](https://github.com/PT-OF-CHRISTMAS)  - IM SO JOLLY FOR CHRISTMAS!!!
 
-<img width="236" height="186" alt="image" src="https://github.com/user-attachments/assets/70c7f6c9-2cec-4e02-8397-f2aaa9e725c7" />
+<img width="136" height="86" alt="image" src="https://github.com/user-attachments/assets/70c7f6c9-2cec-4e02-8397-f2aaa9e725c7" />
 
 <div align="center">
   
