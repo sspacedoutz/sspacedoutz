@@ -12,8 +12,6 @@
   &nbsp;<div align="center">
 [♡](https://github.com/pt-of-awesomeness) [♡](https://github.com/pt-fashion) [♡](https://github.com/title-town) [♡](https://github.com/cosplaytown) [♡](https://github.com/ponytowncosplayers)  [♡]( https://github.com/pt-walk-of-fame)  [♡](https://github.com/pt-heavyfictkin)
 
-<img width="664" height="284" alt="image" src="https://github.com/user-attachments/assets/ca030070-a543-45b9-b4a4-6e981eae2c06" />
-
 
 
 
