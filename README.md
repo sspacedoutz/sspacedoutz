@@ -3,14 +3,13 @@
  
 <div align="center">
 
-[♡](https://github.com/PT-OF-CHRISTMAS)  IM SO JOLLY FOR CHRISTMAS
+<img width="668" height="402" alt="image" src="https://github.com/user-attachments/assets/6153e61b-454c-46f1-9175-f2d6ddbe40ba" />
 
-<img width="136" height="86" alt="image" src="https://github.com/user-attachments/assets/70c7f6c9-2cec-4e02-8397-f2aaa9e725c7" />
 
 <div align="center">
   
   &nbsp;<div align="center">
-[♡](https://github.com/pt-of-awesomeness) [♡](https://github.com/pt-fashion) [♡](https://github.com/title-town) [♡](https://github.com/cosplaytown) [♡](https://github.com/ponytowncosplayers)  [♡]( https://github.com/pt-walk-of-fame)  [♡](https://github.com/pt-heavyfictkin)
+[♡](https://github.com/pt-of-awesomeness) [♡](https://github.com/pt-fashion) [♡](https://github.com/title-town) [♡](https://github.com/cosplaytown) [♡](https://github.com/ponytowncosplayers)  [♡]( https://github.com/pt-walk-of-fame)  [♡](https://github.com/pt-heavyfictkin) [♡](https://github.com/PT-OF-CHRISTMAS)
 
 
 
