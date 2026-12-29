@@ -5,7 +5,7 @@
 
 <img width="250" height="230" alt="image" src="https://github.com/user-attachments/assets/61b37821-cb59-4ba4-bf77-fa509461e1b7" />
 
-pebble kin .
+pebble kin . pro/dark ship dni
 
 
 
